@@ -1,0 +1,107 @@
+/* =========================================================
+   LORD ESPORTZ — Responsive Stylesheet
+   Breakpoints: desktop | laptop | tablet | mobile | landscape
+   ========================================================= */
+
+/* ---------- Laptop (<=1200px) ---------- */
+@media (max-width: 1200px) {
+  .footer .container { grid-template-columns: 2fr 1fr 1fr 1fr; }
+  .footer .container > div:nth-child(5) { grid-column: span 4; }
+}
+
+/* ---------- Tablet (<=992px) ---------- */
+@media (max-width: 992px) {
+  .nav-links { display: none; }
+  .nav-toggle { display: block; }
+  .nav-actions { display: none; }
+  .nav-mobile-open .nav-links {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: rgba(10, 10, 10, 0.97);
+    backdrop-filter: blur(16px);
+    padding: 1.5rem;
+    gap: 1.25rem;
+    border-top: 1px solid rgba(255, 0, 0, 0.2);
+  }
+  .nav-mobile-open .nav-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    position: absolute;
+    top: 100%;
+    right: 1.5rem;
+    margin-top: 0;
+  }
+
+  .grid-4 { grid-template-columns: repeat(2, 1fr); }
+  .stat-strip { grid-template-columns: repeat(2, 1fr); }
+  .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+
+  /* Dashboard */
+  .dash-sidebar { transform: translateX(-100%); }
+  .dash-sidebar.open { transform: translateX(0); }
+  .dash-main { margin-left: 0; }
+  .dash-toggle { display: flex; align-items: center; justify-content: center; }
+  .dash-stats { grid-template-columns: repeat(2, 1fr); }
+  .quick-actions { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* ---------- Mobile (<=768px) ---------- */
+@media (max-width: 768px) {
+  body { cursor: auto; }
+  .lord-cursor { display: none; }
+  button, a { cursor: pointer; }
+
+  .section { padding: 3.5rem 1.25rem; }
+  .hero { padding: 7rem 1.25rem 3rem; }
+  .page-header { padding: 7rem 1.25rem 3rem; }
+
+  .grid-2, .grid-3 { grid-template-columns: 1fr; }
+  .grid-4 { grid-template-columns: 1fr; }
+  .stat-strip { grid-template-columns: 1fr 1fr; }
+  .gallery-grid { grid-template-columns: 1fr 1fr; }
+  .form-row { grid-template-columns: 1fr; }
+  .social-login { grid-template-columns: 1fr; }
+
+  .count-box { min-width: 70px; padding: 0.75rem 1rem; }
+  .count-num { font-size: 1.8rem; }
+
+  .footer .container { grid-template-columns: 1fr 1fr; gap: 2rem; }
+  .footer .container > div:nth-child(5) { grid-column: span 2; }
+  .footer-bottom { flex-direction: column; text-align: center; }
+
+  .dash-main { padding: 1.25rem; }
+  .dash-stats { grid-template-columns: 1fr; }
+  .quick-actions { grid-template-columns: 1fr 1fr; }
+  .profile-header { flex-direction: column; text-align: center; }
+
+  .t-meta { grid-template-columns: 1fr; }
+  .cta-box { padding: 2rem 1.5rem; }
+}
+
+/* ---------- Small Mobile (<=480px) ---------- */
+@media (max-width: 480px) {
+  .gallery-grid { grid-template-columns: 1fr; }
+  .hero h1 { font-size: 2.2rem; }
+  .countdown { gap: 0.5rem; }
+  .count-box { min-width: 60px; padding: 0.6rem 0.7rem; }
+  .count-num { font-size: 1.5rem; }
+  .footer .container { grid-template-columns: 1fr; }
+  .footer .container > div:nth-child(5) { grid-column: span 1; }
+  .quick-actions { grid-template-columns: 1fr; }
+  .form-card { padding: 1.75rem 1.5rem; }
+}
+
+/* ---------- Landscape Phone ---------- */
+@media (max-height: 500px) and (orientation: landscape) {
+  .hero { min-height: auto; padding: 7rem 1.5rem 2rem; }
+  .hero h1 { font-size: 2.5rem; }
+  .stat-strip { grid-template-columns: repeat(4, 1fr); }
+  .stat-item { flex-direction: column; text-align: center; gap: 0.5rem; padding: 1rem; }
+  .section { padding: 2.5rem 1.25rem; }
+  .loader-screen { flex-direction: row; gap: 1rem; }
+}

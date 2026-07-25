@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Settings — LORD ESPORTZ</title>
+  <meta name="description" content="Manage your account settings, password, theme, and notifications.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/dashboard.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+
+  <div id="dashSidebarSlot"></div>
+
+  <main class="dash-main">
+    <div class="dash-header"><h1>SETTINGS</h1></div>
+
+    <!-- Settings Tabs -->
+    <div class="settings-tabs reveal">
+      <button class="settings-tab active" data-tab="tab-password">Password</button>
+      <button class="settings-tab" data-tab="tab-theme">Theme</button>
+      <button class="settings-tab" data-tab="tab-notif">Notifications</button>
+      <button class="settings-tab" data-tab="tab-delete">Delete Account</button>
+    </div>
+
+    <!-- Password -->
+    <div class="settings-panel" id="tab-password">
+      <div class="glass-card form-card wide" style="margin:0;">
+        <form data-lord-form data-success-msg="Password updated successfully!">
+          <div class="form-alert"></div>
+          <div class="form-group"><label>Current Password</label><input type="password" class="form-input" placeholder="Enter current password" required></div>
+          <div class="form-group"><label>New Password</label><input type="password" class="form-input" placeholder="Min 8 characters" required></div>
+          <div class="form-group"><label>Confirm New Password</label><input type="password" class="form-input" placeholder="Re-enter new password" required></div>
+          <button type="submit" class="btn-lord"><span>Update Password</span></button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Theme -->
+    <div class="settings-panel hidden" id="tab-theme">
+      <div class="glass-card form-card wide" style="margin:0;">
+        <h3 style="margin-bottom:1.5rem;">THEME PREFERENCE</h3>
+        <div class="form-group">
+          <label>Display Theme</label>
+          <select class="form-input">
+            <option>Dark Gaming (Default)</option>
+            <option>Midnight Red</option>
+            <option>Crimson Black</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Accent Color</label>
+          <select class="form-input">
+            <option>Fire Orange (#ff5500)</option>
+            <option>Blood Red (#ff0000)</option>
+            <option>Ember Yellow (#ffaa00)</option>
+          </select>
+        </div>
+        <button class="btn-lord"><span>Save Theme</span></button>
+      </div>
+    </div>
+
+    <!-- Notifications -->
+    <div class="settings-panel hidden" id="tab-notif">
+      <div class="glass-card form-card wide" style="margin:0;">
+        <h3 style="margin-bottom:1.5rem;">NOTIFICATION PREFERENCES</h3>
+        <div style="display:flex;justify-content:space-between;align-items:center;padding:1rem 0;border-bottom:1px solid rgba(255,255,255,0.05);">
+          <div><h4 style="font-size:0.9rem;color:#fff;">Tournament Reminders</h4><p style="font-size:0.8rem;color:rgba(255,255,255,0.5);">Get notified before matches start</p></div>
+          <label class="toggle"><input type="checkbox" checked><span class="slider"></span></label>
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:center;padding:1rem 0;border-bottom:1px solid rgba(255,255,255,0.05);">
+          <div><h4 style="font-size:0.9rem;color:#fff;">Room ID Alerts</h4><p style="font-size:0.8rem;color:rgba(255,255,255,0.5);">Receive room IDs and passwords</p></div>
+          <label class="toggle"><input type="checkbox" checked><span class="slider"></span></label>
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:center;padding:1rem 0;border-bottom:1px solid rgba(255,255,255,0.05);">
+          <div><h4 style="font-size:0.9rem;color:#fff;">Payment Updates</h4><p style="font-size:0.8rem;color:rgba(255,255,255,0.5);">Wallet and payout notifications</p></div>
+          <label class="toggle"><input type="checkbox" checked><span class="slider"></span></label>
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:center;padding:1rem 0;">
+          <div><h4 style="font-size:0.9rem;color:#fff;">Newsletter</h4><p style="font-size:0.8rem;color:rgba(255,255,255,0.5);">Esports news and updates</p></div>
+          <label class="toggle"><input type="checkbox"><span class="slider"></span></label>
+        </div>
+      </div>
+    </div>
+
+    <!-- Delete Account -->
+    <div class="settings-panel hidden" id="tab-delete">
+      <div class="glass-card form-card wide" style="margin:0;border-color:rgba(255,0,0,0.5);">
+        <div class="alert alert-error"><i class="fa-solid fa-triangle-exclamation"></i> Warning: This action is permanent and cannot be undone.</div>
+        <h3 style="margin-bottom:1rem;">DELETE YOUR ACCOUNT</h3>
+        <p class="text-white-60" style="margin-bottom:1.5rem;">All your data, tournament history, and wallet balance will be permanently removed. This action cannot be reversed.</p>
+        <form data-lord-form data-success-msg="Account deletion request submitted. You will be logged out.">
+          <div class="form-alert"></div>
+          <div class="form-group"><label>Type DELETE to confirm</label><input type="text" class="form-input" placeholder="DELETE" required></div>
+          <div class="form-group"><label>Password</label><input type="password" class="form-input" placeholder="Enter your password" required></div>
+          <button type="submit" class="btn-lord" style="background:linear-gradient(135deg,#ff0000,#aa0000);"><span>Delete Account Permanently</span></button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <script src="../js/app.js"></script>
+</body>
+</html>

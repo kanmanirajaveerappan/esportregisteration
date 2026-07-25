@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile — LORD ESPORTZ</title>
+  <meta name="description" content="Your player profile — stats, achievements, and tournament history.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/dashboard.css">
+  <link rel="stylesheet" href="../css/profile.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+
+  <div id="dashSidebarSlot"></div>
+
+  <main class="dash-main">
+    <div class="dash-header">
+      <h1>MY <span>PROFILE</span></h1>
+      <div class="dash-actions"><button class="btn-lord btn-sm"><span><i class="fa-solid fa-pen"></i> Edit Profile</span></button></div>
+    </div>
+
+    <!-- Profile Cover & Avatar -->
+    <div class="glass-card reveal" style="margin-bottom:1.5rem;overflow:hidden;">
+      <div class="profile-cover">
+        <div class="profile-avatar-lg"><img src="https://images.pexels.com/photos/3785084/pexels-photo-3785084.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Player"></div>
+      </div>
+      <div class="profile-info">
+        <h2>GhostReaper</h2>
+        <div class="pi-ign">GH0ST · RANK #1</div>
+        <div class="pi-meta">
+          <span><i class="fa-solid fa-location-dot"></i> Mumbai, India</span>
+          <span><i class="fa-solid fa-fire"></i> Free Fire UID: 1234567890</span>
+          <span><i class="fa-solid fa-calendar"></i> Joined Jan 2022</span>
+        </div>
+        <div class="pi-badges mt-2" style="display:flex;gap:0.5rem;flex-wrap:wrap;">
+          <span class="badge badge-red"><i class="fa-solid fa-crown"></i> Season 6 MVP</span>
+          <span class="badge badge-orange"><i class="fa-solid fa-trophy"></i> 24x Winner</span>
+          <span class="badge badge-green"><i class="fa-solid fa-shield-halved"></i> Verified</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stats -->
+    <div class="profile-stats reveal">
+      <div class="glass-card p-stat"><div class="ps-icon"><i class="fa-solid fa-trophy"></i></div><div class="ps-val">24</div><div class="ps-label">Wins</div></div>
+      <div class="glass-card p-stat"><div class="ps-icon"><i class="fa-solid fa-skull"></i></div><div class="ps-val">1842</div><div class="ps-label">Kills</div></div>
+      <div class="glass-card p-stat"><div class="ps-icon"><i class="fa-solid fa-gamepad"></i></div><div class="ps-val">86</div><div class="ps-label">Matches</div></div>
+      <div class="glass-card p-stat"><div class="ps-icon"><i class="fa-solid fa-star"></i></div><div class="ps-val">9820</div><div class="ps-label">Rating</div></div>
+    </div>
+
+    <!-- Achievements -->
+    <div class="section-head reveal" style="text-align:left;margin-bottom:1.5rem;"><h2 style="font-size:1.5rem;">ACHIEVEMENTS</h2></div>
+    <div class="grid-4 reveal">
+      <div class="glass-card achievement"><div class="ach-icon"><i class="fa-solid fa-crown"></i></div><h4>Season 6 MVP</h4><p>Top player of the season</p></div>
+      <div class="glass-card achievement"><div class="ach-icon"><i class="fa-solid fa-fire"></i></div><h4>1800 Kills Club</h4><p>First to reach 1800 kills</p></div>
+      <div class="glass-card achievement"><div class="ach-icon"><i class="fa-solid fa-trophy"></i></div><h4>24x Champion</h4><p>24 tournament wins</p></div>
+      <div class="glass-card achievement"><div class="ach-icon"><i class="fa-solid fa-bolt"></i></div><h4>Speed Demon</h4><p>30 kills in a single match</p></div>
+    </div>
+
+    <!-- Tournament History -->
+    <div class="section-head reveal" style="text-align:left;margin:2rem 0 1.5rem;"><h2 style="font-size:1.5rem;">TOURNAMENT HISTORY</h2></div>
+    <div class="glass-card reveal" style="padding:1.5rem;">
+      <div class="table-wrap">
+        <table class="lord-table">
+          <thead><tr><th>Tournament</th><th>Date</th><th>Kills</th><th>Position</th><th>Prize</th></tr></thead>
+          <tbody>
+            <tr><td>LORD Pro Series S6</td><td>Jul 20, 2026</td><td>248</td><td class="rank-cell">1st</td><td style="color:var(--orange);">₹5,00,000</td></tr>
+            <tr><td>BGMI Masters Cup</td><td>Jul 10, 2026</td><td>231</td><td class="rank-cell">2nd</td><td style="color:var(--orange);">₹2,50,000</td></tr>
+            <tr><td>Valorant Champions Clash</td><td>Jun 28, 2026</td><td>220</td><td class="rank-cell">1st</td><td style="color:var(--orange);">₹4,00,000</td></tr>
+            <tr><td>Free Fire Solo Showdown</td><td>Jun 15, 2026</td><td>198</td><td class="rank-cell">3rd</td><td style="color:var(--orange);">₹1,50,000</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+
+  <script src="../js/app.js"></script>
+</body>
+</html>

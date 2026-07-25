@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Team — LORD ESPORTZ</title>
+  <meta name="description" content="View your team members, captain, statistics, and match history.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/dashboard.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+
+  <div id="dashSidebarSlot"></div>
+
+  <main class="dash-main">
+    <div class="dash-header"><h1>MY <span>TEAM</span></h1><div class="dash-actions"><a href="createteam.html" class="btn-ghost btn-sm"><i class="fa-solid fa-plus"></i> New Team</a></div></div>
+
+    <!-- Team Header -->
+    <div class="glass-card reveal" style="padding:2rem;margin-bottom:1.5rem;">
+      <div style="display:flex;align-items:center;gap:1.5rem;flex-wrap:wrap;">
+        <div style="width:80px;height:80px;border-radius:16px;background:linear-gradient(135deg,var(--red),var(--orange));box-shadow:0 0 25px rgba(255,0,0,0.4);"></div>
+        <div style="flex:1;">
+          <h2 style="font-size:1.5rem;">Phoenix Legion</h2>
+          <p class="text-orange" style="font-family:'Orbitron';font-size:0.8rem;letter-spacing:0.15em;">PXL · FREE FIRE · SQUAD</p>
+          <p class="text-white-60" style="font-size:0.85rem;margin-top:0.5rem;">Season 6 Champions · 24 tournament wins</p>
+        </div>
+        <span class="badge badge-green"><i class="fa-solid fa-circle-check"></i> Active</span>
+      </div>
+    </div>
+
+    <!-- Team Stats -->
+    <div class="dash-stats reveal">
+      <div class="glass-card dash-stat"><div class="ds-icon"><i class="fa-solid fa-trophy"></i></div><div><div class="ds-val">24</div><div class="ds-label">Wins</div></div></div>
+      <div class="glass-card dash-stat"><div class="ds-icon"><i class="fa-solid fa-skull"></i></div><div><div class="ds-val">1842</div><div class="ds-label">Total Kills</div></div></div>
+      <div class="glass-card dash-stat"><div class="ds-icon"><i class="fa-solid fa-gamepad"></i></div><div><div class="ds-val">86</div><div class="ds-label">Matches</div></div></div>
+      <div class="glass-card dash-stat"><div class="ds-icon"><i class="fa-solid fa-star"></i></div><div><div class="ds-val">1842</div><div class="ds-label">Points</div></div></div>
+    </div>
+
+    <!-- Members -->
+    <div class="glass-card dash-card reveal">
+      <h3>TEAM MEMBERS</h3>
+      <div class="member-row"><div class="mr-avatar"><img src="https://images.pexels.com/photos/3785084/pexels-photo-3785084.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Captain"></div><div style="flex:1;"><h4>GhostReaper</h4><p>GH0ST · 1842 kills</p></div><span class="captain-badge">Captain</span></div>
+      <div class="member-row"><div class="mr-avatar"><img src="https://images.pexels.com/photos/1043471/pexels-photo-1043471.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Member 2"></div><div style="flex:1;"><h4>VenomX</h4><p>VNMX · 1720 kills</p></div><span class="badge badge-orange">Member</span></div>
+      <div class="member-row"><div class="mr-avatar"><img src="https://images.pexels.com/photos/1681010/pexels-photo-1681010.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Member 3"></div><div style="flex:1;"><h4>ShadowBlade</h4><p>SHDW · 1655 kills</p></div><span class="badge badge-orange">Member</span></div>
+      <div class="member-row"><div class="mr-avatar"><img src="https://images.pexels.com/photos/7640297/pexels-photo-7640297.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Member 4"></div><div style="flex:1;"><h4>NightFury</h4><p>NTRY · 1590 kills</p></div><span class="badge badge-orange">Member</span></div>
+    </div>
+
+    <!-- Recent Matches -->
+    <div class="glass-card dash-card reveal">
+      <h3>RECENT MATCHES</h3>
+      <div class="glass-card t-list-item"><div class="tli-info"><h4>LORD Pro Series S6 — Finals</h4><p>Jul 20, 2026 · Winner Winner</p></div><span class="badge badge-green">1st Place</span></div>
+      <div class="glass-card t-list-item"><div class="tli-info"><h4>BGMI Masters Cup — Match 5</h4><p>Jul 15, 2026 · Ranked 4th</p></div><span class="badge badge-orange">4th Place</span></div>
+      <div class="glass-card t-list-item"><div class="tli-info"><h4>Valorant Champions Clash</h4><p>Jun 28, 2026 · Winner Winner</p></div><span class="badge badge-green">1st Place</span></div>
+    </div>
+  </main>
+
+  <script src="../js/app.js"></script>
+</body>
+</html>

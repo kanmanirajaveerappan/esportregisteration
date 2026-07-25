@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Leaderboard — LORD ESPORTZ</title>
+  <meta name="description" content="Top players, top teams, MVP, and weekly rankings.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/dashboard.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+
+  <div id="dashSidebarSlot"></div>
+
+  <main class="dash-main">
+    <div class="dash-header"><h1>LEADER<span>BOARD</span></h1></div>
+
+    <!-- Filter -->
+    <div class="filter-bar reveal">
+      <button class="filter-btn active">Top Players</button>
+      <button class="filter-btn">Top Teams</button>
+      <button class="filter-btn">MVP</button>
+      <button class="filter-btn">Weekly</button>
+    </div>
+
+    <!-- Top 3 Podium -->
+    <div class="grid-3 reveal" style="margin-bottom:2rem;">
+      <div class="glass-card" style="padding:2rem;text-align:center;border-color:var(--red);box-shadow:0 0 30px rgba(255,0,0,0.3);">
+        <div style="width:80px;height:80px;border-radius:50%;background:linear-gradient(135deg,var(--red),var(--orange));margin:0 auto 1rem;padding:3px;"><img src="https://images.pexels.com/photos/3785084/pexels-photo-3785084.jpeg?auto=compress&cs=tinysrgb&w=200" style="width:100%;height:100%;border-radius:50%;object-fit:cover;" alt="1"></div>
+        <h3>GhostReaper</h3><p class="text-orange" style="font-family:'Orbitron';font-size:0.8rem;">9820 RATING</p>
+      </div>
+      <div class="glass-card" style="padding:2rem;text-align:center;">
+        <div style="width:80px;height:80px;border-radius:50%;background:linear-gradient(135deg,var(--red),var(--orange));margin:0 auto 1rem;padding:3px;"><img src="https://images.pexels.com/photos/1043471/pexels-photo-1043471.jpeg?auto=compress&cs=tinysrgb&w=200" style="width:100%;height:100%;border-radius:50%;object-fit:cover;" alt="2"></div>
+        <h3>VenomX</h3><p class="text-orange" style="font-family:'Orbitron';font-size:0.8rem;">9610 RATING</p>
+      </div>
+      <div class="glass-card" style="padding:2rem;text-align:center;">
+        <div style="width:80px;height:80px;border-radius:50%;background:linear-gradient(135deg,var(--red),var(--orange));margin:0 auto 1rem;padding:3px;"><img src="https://images.pexels.com/photos/1681010/pexels-photo-1681010.jpeg?auto=compress&cs=tinysrgb&w=200" style="width:100%;height:100%;border-radius:50%;object-fit:cover;" alt="3"></div>
+        <h3>ShadowBlade</h3><p class="text-orange" style="font-family:'Orbitron';font-size:0.8rem;">9480 RATING</p>
+      </div>
+    </div>
+
+    <!-- Full Leaderboard Table -->
+    <div class="glass-card reveal" style="padding:1.5rem;">
+      <div class="table-wrap">
+        <table class="lord-table">
+          <thead><tr><th>Rank</th><th style="text-align:left;">Player</th><th>IGN</th><th>Kills</th><th>Wins</th><th>Rating</th></tr></thead>
+          <tbody>
+            <tr><td class="rank-cell">1</td><td style="text-align:left;">GhostReaper</td><td>GH0ST</td><td>1842</td><td>24</td><td style="color:var(--orange);font-weight:700;">9820</td></tr>
+            <tr><td class="rank-cell">2</td><td style="text-align:left;">VenomX</td><td>VNMX</td><td>1720</td><td>19</td><td style="color:var(--orange);font-weight:700;">9610</td></tr>
+            <tr><td class="rank-cell">3</td><td style="text-align:left;">ShadowBlade</td><td>SHDW</td><td>1655</td><td>16</td><td style="color:var(--orange);font-weight:700;">9480</td></tr>
+            <tr><td class="rank-cell">4</td><td style="text-align:left;">NightFury</td><td>NTRY</td><td>1590</td><td>14</td><td style="color:var(--orange);font-weight:700;">9310</td></tr>
+            <tr><td class="rank-cell">5</td><td style="text-align:left;">StormBreaker</td><td>STRM</td><td>1480</td><td>11</td><td style="color:var(--orange);font-weight:700;">9150</td></tr>
+            <tr><td class="rank-cell">6</td><td style="text-align:left;">DragonSlayer</td><td>DRGN</td><td>1390</td><td>9</td><td style="color:var(--orange);font-weight:700;">8980</td></tr>
+            <tr><td class="rank-cell">7</td><td style="text-align:left;">FalconKing</td><td>FALC</td><td>1310</td><td>8</td><td style="color:var(--orange);font-weight:700;">8820</td></tr>
+            <tr><td class="rank-cell">8</td><td style="text-align:left;">ReaperX</td><td>RPRX</td><td>1240</td><td>7</td><td style="color:var(--orange);font-weight:700;">8690</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+
+  <script src="../js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tournaments — LORD ESPORTZ</title>
+  <meta name="description" content="Browse all tournaments — Solo, Duo, Squad, Custom, upcoming and completed.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/dashboard.css">
+  <link rel="stylesheet" href="../css/tournament.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+
+  <div id="dashSidebarSlot"></div>
+
+  <main class="dash-main">
+    <div class="dash-header"><h1>TOURNAMENTS</h1></div>
+
+    <!-- Filter Tabs -->
+    <div class="t-tabs reveal">
+      <button class="t-tab active" data-mode="all">All</button>
+      <button class="t-tab" data-mode="solo">Solo</button>
+      <button class="t-tab" data-mode="duo">Duo</button>
+      <button class="t-tab" data-mode="squad">Squad</button>
+      <button class="t-tab" data-mode="custom">Custom</button>
+      <button class="t-tab" data-mode="upcoming">Upcoming</button>
+      <button class="t-tab" data-mode="completed">Completed</button>
+    </div>
+
+    <!-- Tournament Cards -->
+    <div class="grid-3 reveal">
+      <article class="glass-card t-card" data-t-mode="squad">
+        <div class="t-img"><img src="https://images.pexels.com/photos/7915217/pexels-photo-7915217.jpeg?auto=compress&cs=tinysrgb&w=900" alt="FF"><span class="t-tag">Featured</span><div class="t-mode"><i class="fa-solid fa-fire"></i> Squad</div></div>
+        <div class="t-body"><h3>LORD Pro Series — Free Fire</h3><div class="t-meta"><div><i class="fa-solid fa-trophy"></i> ₹10,00,000</div><div><i class="fa-solid fa-calendar"></i> Aug 15</div><div><i class="fa-solid fa-users"></i> 480/600</div></div><a href="tournamentdetails.html" class="btn-lord btn-block mt-2 btn-sm"><span>View Details</span></a></div>
+      </article>
+      <article class="glass-card t-card" data-t-mode="duo">
+        <div class="t-img"><img src="https://images.pexels.com/photos/1670974/pexels-photo-1670974.jpeg?auto=compress&cs=tinysrgb&w=900" alt="BGMI"><span class="t-tag">Hot</span><div class="t-mode"><i class="fa-solid fa-gamepad"></i> Duo</div></div>
+        <div class="t-body"><h3>BGMI Masters Cup</h3><div class="t-meta"><div><i class="fa-solid fa-trophy"></i> ₹5,00,000</div><div><i class="fa-solid fa-calendar"></i> Aug 22</div><div><i class="fa-solid fa-users"></i> 210/300</div></div><a href="tournamentdetails.html" class="btn-lord btn-block mt-2 btn-sm"><span>View Details</span></a></div>
+      </article>
+      <article class="glass-card t-card" data-t-mode="squad">
+        <div class="t-img"><img src="https://images.pexels.com/photos/7766537/pexels-photo-7766537.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Valorant"><span class="t-tag">New</span><div class="t-mode"><i class="fa-solid fa-crosshairs"></i> 5v5</div></div>
+        <div class="t-body"><h3>Valorant Champions Clash</h3><div class="t-meta"><div><i class="fa-solid fa-trophy"></i> ₹8,00,000</div><div><i class="fa-solid fa-calendar"></i> Sep 05</div><div><i class="fa-solid fa-users"></i> 96/128</div></div><a href="tournamentdetails.html" class="btn-lord btn-block mt-2 btn-sm"><span>View Details</span></a></div>
+      </article>
+      <article class="glass-card t-card" data-t-mode="solo">
+        <div class="t-img"><img src="https://images.pexels.com/photos/3785084/pexels-photo-3785084.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Solo"><span class="t-tag">Solo</span><div class="t-mode"><i class="fa-solid fa-user"></i> Solo</div></div>
+        <div class="t-body"><h3>Free Fire Solo Showdown</h3><div class="t-meta"><div><i class="fa-solid fa-trophy"></i> ₹2,00,000</div><div><i class="fa-solid fa-calendar"></i> Aug 30</div><div><i class="fa-solid fa-users"></i> 180/250</div></div><a href="tournamentdetails.html" class="btn-lord btn-block mt-2 btn-sm"><span>View Details</span></a></div>
+      </article>
+      <article class="glass-card t-card" data-t-mode="custom">
+        <div class="t-img"><img src="https://images.pexels.com/photos/7640297/pexels-photo-7640297.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Custom"><span class="t-tag">Custom</span><div class="t-mode"><i class="fa-solid fa-wrench"></i> Custom</div></div>
+        <div class="t-body"><h3>Custom Room Championship</h3><div class="t-meta"><div><i class="fa-solid fa-trophy"></i> ₹3,00,000</div><div><i class="fa-solid fa-calendar"></i> Sep 10</div><div><i class="fa-solid fa-users"></i> 90/100</div></div><a href="tournamentdetails.html" class="btn-lord btn-block mt-2 btn-sm"><span>View Details</span></a></div>
+      </article>
+      <article class="glass-card t-card" data-t-mode="duo">
+        <div class="t-img"><img src="https://images.pexels.com/photos/1681010/pexels-photo-1681010.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Duo"><span class="t-tag">Duo</span><div class="t-mode"><i class="fa-solid fa-user-group"></i> Duo</div></div>
+        <div class="t-body"><h3>Free Fire Duo Battle</h3><div class="t-meta"><div><i class="fa-solid fa-trophy"></i> ₹1,50,000</div><div><i class="fa-solid fa-calendar"></i> Sep 15</div><div><i class="fa-solid fa-users"></i> 120/150</div></div><a href="tournamentdetails.html" class="btn-lord btn-block mt-2 btn-sm"><span>View Details</span></a></div>
+      </article>
+    </div>
+  </main>
+
+  <script src="../js/app.js"></script>
+  <script src="../js/tournament.js"></script>
+</body>
+</html>

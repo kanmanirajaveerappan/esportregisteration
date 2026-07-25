@@ -1,0 +1,122 @@
+/* =========================================================
+   LORD ESPORTZ — Login/Signup Stylesheet
+   Gaming login card with animated background
+   ========================================================= */
+
+/* ---------- Auth Page Layout ---------- */
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6rem 1.5rem 3rem;
+  position: relative;
+  overflow: hidden;
+}
+
+/* ---------- Animated background orbs ---------- */
+.auth-page::before,
+.auth-page::after {
+  content: '';
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  z-index: -1;
+  animation: floatOrb 8s ease-in-out infinite;
+}
+.auth-page::before {
+  width: 400px;
+  height: 400px;
+  background: rgba(255, 0, 0, 0.15);
+  top: -100px;
+  left: -100px;
+}
+.auth-page::after {
+  width: 350px;
+  height: 350px;
+  background: rgba(255, 85, 0, 0.12);
+  bottom: -80px;
+  right: -80px;
+  animation-delay: 2s;
+}
+@keyframes floatOrb {
+  0%, 100% { transform: translate(0, 0); }
+  50% { transform: translate(30px, -30px); }
+}
+
+/* ---------- Auth Card ---------- */
+.auth-card {
+  width: 100%;
+  max-width: 460px;
+  padding: 2.5rem;
+  position: relative;
+}
+
+/* ---------- Auth Header ---------- */
+.auth-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+.auth-logo .logo-mark {
+  width: 72px;
+  height: 72px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, var(--red), var(--orange));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 20px rgba(255, 0, 0, 0.5);
+}
+.auth-logo .logo-mark img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 14px;
+}
+.auth-logo .logo-text {
+  font-family: 'Orbitron', sans-serif;
+  font-weight: 900;
+  font-size: 1.3rem;
+  letter-spacing: 0.15em;
+}
+.auth-logo .l1 { color: var(--white); }
+.auth-logo .l2 { color: var(--orange); }
+
+.auth-title { text-align: center; margin-bottom: 2rem; }
+.auth-title h1 { font-size: 1.8rem; color: var(--white); }
+.auth-title h1 span { color: var(--orange); }
+.auth-title p { margin-top: 0.5rem; color: rgba(255, 255, 255, 0.5); font-size: 0.9rem; }
+
+/* ---------- Remember / Forgot row ---------- */
+.auth-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; }
+.auth-link { color: var(--orange); font-size: 0.8rem; font-family: 'Orbitron', sans-serif; letter-spacing: 0.05em; }
+.auth-link:hover { color: var(--red); }
+
+/* ---------- Auth footer ---------- */
+.auth-footer { text-align: center; margin-top: 1.5rem; color: rgba(255, 255, 255, 0.5); font-size: 0.85rem; }
+.auth-footer a { color: var(--orange); font-family: 'Orbitron', sans-serif; }
+
+/* ---------- OTP boxes ---------- */
+.otp-group { display: flex; gap: 0.75rem; justify-content: center; margin-bottom: 1.5rem; }
+.otp-input {
+  width: 56px;
+  height: 64px;
+  text-align: center;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  background: rgba(10, 10, 10, 0.6);
+  border: 1px solid rgba(255, 0, 0, 0.2);
+  border-radius: 10px;
+  color: var(--white);
+  transition: all var(--transition);
+}
+.otp-input:focus { outline: none; border-color: var(--red); box-shadow: 0 0 15px rgba(255, 0, 0, 0.3); }
+
+/* ---------- Steps indicator ---------- */
+.auth-steps { display: flex; justify-content: center; gap: 0.5rem; margin-bottom: 1.5rem; }
+.auth-step { width: 32px; height: 4px; border-radius: 2px; background: rgba(255, 255, 255, 0.15); transition: var(--transition); }
+.auth-step.active { background: linear-gradient(90deg, var(--red), var(--orange)); box-shadow: 0 0 8px rgba(255, 0, 0, 0.5); }

@@ -1,0 +1,156 @@
+/* =========================================================
+   LORD ESPORTZ — Tournament Stylesheet
+   Tournament listing, details, registration, rules
+   ========================================================= */
+
+/* ---------- Tournament Filter Tabs ---------- */
+.t-tabs { display: flex; gap: 0.5rem; justify-content: center; margin-bottom: 2.5rem; flex-wrap: wrap; }
+.t-tab {
+  padding: 0.6rem 1.4rem;
+  border-radius: 999px;
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  color: rgba(255, 255, 255, 0.7);
+  font-family: 'Orbitron', sans-serif;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  cursor: none;
+  transition: all var(--transition);
+}
+.t-tab:hover, .t-tab.active {
+  background: linear-gradient(135deg, var(--red), var(--orange));
+  border-color: transparent;
+  color: var(--white);
+  box-shadow: 0 0 15px rgba(255, 0, 0, 0.4);
+}
+
+/* ---------- Tournament Details Hero ---------- */
+.td-hero {
+  position: relative;
+  border-radius: var(--radius);
+  overflow: hidden;
+  min-height: 320px;
+  display: flex;
+  align-items: flex-end;
+  padding: 2rem;
+  margin-bottom: 2rem;
+}
+.td-hero img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.td-hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, var(--darker), transparent 70%);
+}
+.td-hero .td-content { position: relative; z-index: 1; }
+.td-hero h1 { font-size: 2.2rem; color: var(--white); }
+.td-hero .td-meta { display: flex; gap: 1.5rem; margin-top: 0.75rem; flex-wrap: wrap; }
+.td-hero .td-meta span { display: flex; align-items: center; gap: 0.4rem; color: rgba(255, 255, 255, 0.7); font-size: 0.9rem; }
+.td-hero .td-meta i { color: var(--orange); }
+
+/* ---------- Detail Info Grid ---------- */
+.td-grid { display: grid; grid-template-columns: 2fr 1fr; gap: 1.5rem; }
+.td-info-card { padding: 1.5rem; margin-bottom: 1.5rem; }
+.td-info-card h3 { font-size: 1.1rem; color: var(--white); margin-bottom: 1rem; padding-bottom: 0.75rem; border-bottom: 1px solid rgba(255, 0, 0, 0.15); }
+.td-info-card .info-row { display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid rgba(255, 255, 255, 0.05); }
+.td-info-card .info-row:last-child { border-bottom: none; }
+.td-info-card .info-row .ir-label { color: rgba(255, 255, 255, 0.5); font-size: 0.85rem; }
+.td-info-card .info-row .ir-val { color: var(--orange); font-family: 'Orbitron', sans-serif; font-weight: 600; font-size: 0.85rem; }
+
+/* ---------- Rules Card ---------- */
+.rule-card { padding: 1.5rem; margin-bottom: 1.25rem; }
+.rule-card .rule-head { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem; }
+.rule-card .rule-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, rgba(255, 0, 0, 0.2), rgba(255, 85, 0, 0.2));
+  border: 1px solid rgba(255, 0, 0, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--orange);
+  font-size: 1.2rem;
+}
+.rule-card h3 { font-size: 1rem; color: var(--white); }
+.rule-card ol, .rule-card ul { padding-left: 1.25rem; color: rgba(255, 255, 255, 0.6); }
+.rule-card li { margin-bottom: 0.5rem; line-height: 1.6; font-size: 0.9rem; }
+
+/* ---------- Registration Steps ---------- */
+.reg-steps { display: flex; justify-content: space-between; margin-bottom: 2.5rem; position: relative; }
+.reg-steps::before {
+  content: '';
+  position: absolute;
+  top: 20px;
+  left: 10%;
+  right: 10%;
+  height: 2px;
+  background: rgba(255, 255, 255, 0.1);
+}
+.reg-step { text-align: center; position: relative; z-index: 1; }
+.reg-step .rs-num {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 0.5rem;
+  font-family: 'Orbitron', sans-serif;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.5);
+  transition: var(--transition);
+}
+.reg-step.active .rs-num { background: linear-gradient(135deg, var(--red), var(--orange)); border-color: transparent; color: var(--white); box-shadow: 0 0 15px rgba(255, 0, 0, 0.5); }
+.reg-step.done .rs-num { background: rgba(0, 255, 100, 0.2); border-color: rgba(0, 255, 100, 0.3); color: #00ff64; }
+.reg-step .rs-label { font-family: 'Orbitron', sans-serif; font-size: 0.7rem; color: rgba(255, 255, 255, 0.5); text-transform: uppercase; letter-spacing: 0.1em; }
+.reg-step.active .rs-label, .reg-step.done .rs-label { color: var(--white); }
+
+/* ---------- QR Code Box ---------- */
+.qr-box { text-align: center; padding: 2rem; }
+.qr-code {
+  width: 200px;
+  height: 200px;
+  margin: 0 auto 1.5rem;
+  background: var(--white);
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 0 30px rgba(255, 0, 0, 0.3);
+}
+.qr-code img { width: 100%; height: 100%; object-fit: contain; }
+.qr-box .upi-id { font-family: 'Orbitron', sans-serif; color: var(--orange); font-size: 1rem; letter-spacing: 0.1em; margin-bottom: 1rem; }
+
+/* ---------- Upload Box ---------- */
+.upload-box {
+  border: 2px dashed rgba(255, 0, 0, 0.3);
+  border-radius: 12px;
+  padding: 2rem;
+  text-align: center;
+  cursor: none;
+  transition: all var(--transition);
+}
+.upload-box:hover { border-color: var(--red); background: rgba(255, 0, 0, 0.05); }
+.upload-box i { font-size: 2rem; color: var(--orange); margin-bottom: 0.75rem; }
+.upload-box p { color: rgba(255, 255, 255, 0.5); font-size: 0.85rem; }
+
+/* ---------- Points Table ---------- */
+.points-table th, .points-table td { text-align: center; }
+.points-table .team-cell { text-align: left; display: flex; align-items: center; gap: 0.75rem; }
+.points-table .team-cell .tc-logo { width: 32px; height: 32px; border-radius: 8px; background: linear-gradient(135deg, var(--red), var(--orange)); flex-shrink: 0; }
+
+/* ---------- Match Schedule Card ---------- */
+.match-card { padding: 1.25rem; display: flex; align-items: center; gap: 1.25rem; margin-bottom: 1rem; }
+.match-card .match-date {
+  text-align: center;
+  flex-shrink: 0;
+  width: 64px;
+}
+.match-card .match-date .md-day { font-family: 'Orbitron', sans-serif; font-weight: 900; font-size: 1.5rem; color: var(--white); }
+.match-card .match-date .md-month { font-family: 'Orbitron', sans-serif; font-size: 0.65rem; color: var(--orange); text-transform: uppercase; letter-spacing: 0.1em; }
+.match-card .match-teams { flex: 1; }
+.match-card .match-teams h4 { font-family: 'Orbitron', sans-serif; font-size: 0.95rem; color: var(--white); }
+.match-card .match-teams p { font-size: 0.8rem; color: rgba(255, 255, 255, 0.5); }
+.match-card .match-time { font-family: 'Orbitron', sans-serif; color: var(--orange); font-size: 0.85rem; }

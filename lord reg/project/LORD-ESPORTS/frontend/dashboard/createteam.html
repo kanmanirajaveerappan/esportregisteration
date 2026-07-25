@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Team — LORD ESPORTZ</title>
+  <meta name="description" content="Create your own esports team and invite players.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/dashboard.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+
+  <div id="dashSidebarSlot"></div>
+
+  <main class="dash-main">
+    <div class="dash-header"><h1>CREATE <span>TEAM</span></h1></div>
+
+    <div class="glass-card form-card wide reveal" style="margin:0;">
+      <form data-lord-form data-success-msg="Team created successfully!" data-redirect="myteam.html">
+        <div class="form-alert"></div>
+        <!-- Team Logo Upload -->
+        <div class="form-group">
+          <label>Team Logo</label>
+          <div class="upload-box" style="margin-top:0.5rem;">
+            <i class="fa-solid fa-cloud-arrow-up"></i>
+            <p>Click to upload team logo (PNG/JPG, max 2MB)</p>
+          </div>
+        </div>
+        <div class="form-group"><label>Team Name</label><input type="text" class="form-input" placeholder="e.g. Phoenix Legion" required></div>
+        <div class="form-group"><label>Team Tag (Short Code)</label><input type="text" class="form-input" placeholder="e.g. PXL" maxlength="4" required></div>
+        <div class="form-group"><label>Description</label><textarea class="form-input" placeholder="Tell us about your team..." required></textarea></div>
+        <div class="form-row">
+          <div class="form-group"><label>Game</label>
+            <select class="form-input" required>
+              <option value="">Select game</option>
+              <option>Free Fire</option>
+              <option>BGMI</option>
+              <option>Valorant</option>
+            </select>
+          </div>
+          <div class="form-group"><label>Team Type</label>
+            <select class="form-input" required>
+              <option value="">Select type</option>
+              <option>Squad (4 players)</option>
+              <option>Duo (2 players)</option>
+              <option>5v5 (5 players)</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group"><label>Invite Players (IGN or UID)</label><input type="text" class="form-input" placeholder="Comma-separated list of player IGNs"></div>
+        <button type="submit" class="btn-lord btn-block"><span><i class="fa-solid fa-plus"></i> Create Team</span></button>
+      </form>
+    </div>
+  </main>
+
+  <script src="../js/app.js"></script>
+</body>
+</html>

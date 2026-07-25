@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register — LORD ESPORTZ</title>
+  <meta name="description" content="Create your LORD ESPORTZ player account and start competing.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/login.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- ===== Signup Page ===== -->
+  <section class="auth-page">
+    <div class="glass-card auth-card reveal" style="max-width:540px;">
+      <div class="auth-logo">
+        <div class="logo-mark">
+          <img src="img/lo.png" alt="LORD ESPORTZ logo">
+        </div>
+        <div class="logo-text"><span class="l1">LORD</span> <span class="l2">ESPORTZ</span></div>
+      </div>
+
+      <div class="auth-title">
+        <h1>JOIN THE <span>BATTLE</span></h1>
+        <p>Create your player account and start competing</p>
+      </div>
+
+      <!-- Signup Form -->
+      <form data-lord-form data-success-msg="Account created! Redirecting to login..." data-redirect="login.html">
+        <div class="form-alert"></div>
+        <div class="form-group">
+          <label>Player Name</label>
+          <input type="text" class="form-input" placeholder="Your real name" required>
+        </div>
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" class="form-input" placeholder="player@lordesportz.com" required>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Phone Number</label>
+            <input type="tel" class="form-input" placeholder="+91 98765 43210" required>
+          </div>
+          <div class="form-group">
+            <label>Free Fire UID</label>
+            <input type="text" class="form-input" placeholder="1234567890" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>IGN (In-Game Name)</label>
+            <input type="text" class="form-input" placeholder="YourGameTag" required>
+          </div>
+          <div class="form-group">
+            <label>Country</label>
+            <select class="form-input" required>
+              <option value="">Select Country</option>
+              <option>India</option>
+              <option>Bangladesh</option>
+              <option>Pakistan</option>
+              <option>Nepal</option>
+              <option>Indonesia</option>
+              <option>Thailand</option>
+              <option>Brazil</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Password</label>
+          <div style="position:relative;">
+            <input type="password" class="form-input" id="password" placeholder="Min 8 characters" required style="padding-right:2.5rem;">
+            <button type="button" data-toggle-pw="password" style="position:absolute;right:1rem;top:50%;transform:translateY(-50%);background:none;border:none;color:var(--orange);cursor:none;"><i class="fa-solid fa-eye"></i></button>
+          </div>
+          <div style="height:4px;background:rgba(255,255,255,0.1);border-radius:2px;margin-top:0.5rem;overflow:hidden;"><div id="pwStrength" style="height:100%;width:0%;transition:all 0.3s ease;"></div></div>
+        </div>
+        <div class="form-group">
+          <label>Confirm Password</label>
+          <input type="password" class="form-input" placeholder="Re-enter password" required>
+        </div>
+        <div class="form-group">
+          <label class="form-check"><input type="checkbox" required> I agree to the <a href="terms.html" class="auth-link">Terms of Service</a> &amp; <a href="privacypolicy.html" class="auth-link">Privacy Policy</a></label>
+        </div>
+        <button type="submit" class="btn-lord btn-block"><span>Create Account <i class="fa-solid fa-arrow-right"></i></span></button>
+      </form>
+
+      <div class="auth-footer">
+        Already have an account? <a href="login.html">Sign In</a>
+      </div>
+    </div>
+  </section>
+
+  <script src="js/app.js"></script>
+  <script src="js/login.js"></script>
+</body>
+</html>

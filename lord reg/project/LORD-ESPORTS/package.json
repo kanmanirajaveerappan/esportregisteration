@@ -1,0 +1,21 @@
+{
+  "name": "lord-esportz",
+  "version": "1.0.0",
+  "description": "LORD ESPORTZ — Premium esports tournament website built with vanilla HTML, CSS, and JavaScript.",
+  "main": "frontend/index.html",
+  "scripts": {
+    "start": "npx serve frontend",
+    "dev": "npx serve frontend"
+  },
+  "keywords": [
+    "esports",
+    "tournament",
+    "gaming",
+    "free-fire",
+    "bgmi",
+    "valorant",
+    "lord-esportz"
+  ],
+  "author": "LORD ESPORTZ",
+  "license": "UNLICENSED"
+}

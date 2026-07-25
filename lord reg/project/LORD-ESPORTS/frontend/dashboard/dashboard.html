@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard — LORD ESPORTZ</title>
+  <meta name="description" content="Your LORD ESPORTZ player dashboard — stats, matches, wallet, and quick actions.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/dashboard.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+
+  <!-- Sidebar slot (replaced by app.js) -->
+  <div id="dashSidebarSlot"></div>
+
+  <!-- ===== Dashboard Main ===== -->
+  <main class="dash-main">
+    <div class="dash-header">
+      <h1>WELCOME, <span>GHOSTREAPER</span></h1>
+      <div class="dash-actions">
+        <a href="wallet.html" class="btn-ghost btn-sm"><i class="fa-solid fa-wallet"></i> Wallet</a>
+        <a href="notification.html" class="btn-lord btn-sm"><span><i class="fa-solid fa-bell"></i> 3 New</span></a>
+      </div>
+    </div>
+
+    <!-- Stats -->
+    <div class="dash-stats">
+      <div class="glass-card dash-stat reveal"><div class="ds-icon"><i class="fa-solid fa-trophy"></i></div><div><div class="ds-val" data-count="24">0</div><div class="ds-label">Tournaments Won</div></div></div>
+      <div class="glass-card dash-stat reveal"><div class="ds-icon"><i class="fa-solid fa-skull"></i></div><div><div class="ds-val" data-count="1842">0</div><div class="ds-label">Total Kills</div></div></div>
+      <div class="glass-card dash-stat reveal"><div class="ds-icon"><i class="fa-solid fa-star"></i></div><div><div class="ds-val" data-count="9820">0</div><div class="ds-label">Player Rating</div></div></div>
+      <div class="glass-card dash-stat reveal"><div class="ds-icon"><i class="fa-solid fa-wallet"></i></div><div><div class="ds-val">₹<span data-count="250000">0</span></div><div class="ds-label">Wallet Balance</div></div></div>
+    </div>
+
+    <!-- Chart + Quick Actions -->
+    <div style="display:grid;grid-template-columns:2fr 1fr;gap:1.5rem;" class="dash-grid">
+      <!-- Weekly Performance Chart -->
+      <div class="glass-card dash-card reveal">
+        <h3>WEEKLY PERFORMANCE</h3>
+        <div class="chart-bar-wrap" id="chartBars"></div>
+      </div>
+      <!-- Quick Actions -->
+      <div class="glass-card dash-card reveal">
+        <h3>QUICK ACTIONS</h3>
+        <div class="quick-actions" style="grid-template-columns:1fr 1fr;">
+          <a href="tournaments.html" class="glass-card quick-action"><i class="fa-solid fa-trophy"></i><p>Tournaments</p></a>
+          <a href="createteam.html" class="glass-card quick-action"><i class="fa-solid fa-plus"></i><p>Create Team</p></a>
+          <a href="wallet.html" class="glass-card quick-action"><i class="fa-solid fa-money-bill-transfer"></i><p>Withdraw</p></a>
+          <a href="support.html" class="glass-card quick-action"><i class="fa-solid fa-headset"></i><p>Support</p></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Registered Tournaments -->
+    <div class="glass-card dash-card reveal">
+      <h3>REGISTERED TOURNAMENTS</h3>
+      <div class="glass-card t-list-item"><div class="tli-info"><h4>LORD Pro Series — Free Fire</h4><p>Squad · Aug 15, 2026 · 6:00 PM</p></div><div class="tli-prize">₹10,00,000</div><span class="badge badge-green">Confirmed</span></div>
+      <div class="glass-card t-list-item"><div class="tli-info"><h4>BGMI Masters Cup</h4><p>Duo · Aug 22, 2026 · 6:00 PM</p></div><div class="tli-prize">₹5,00,000</div><span class="badge badge-orange">Pending</span></div>
+    </div>
+
+    <!-- Upcoming Matches -->
+    <div class="glass-card dash-card reveal">
+      <h3>UPCOMING MATCHES</h3>
+      <div class="glass-card t-list-item"><div class="tli-info"><h4>Match 3 — Free Fire Pro Series</h4><p>Aug 15, 2026 · Room ID at 5:45 PM</p></div><div class="match-time" data-match-time="2026-08-15T18:00:00" style="font-family:'Orbitron';color:var(--orange);">--</div></div>
+      <div class="glass-card t-list-item"><div class="tli-info"><h4>Match 1 — BGMI Masters</h4><p>Aug 22, 2026 · Room ID at 5:45 PM</p></div><div class="match-time" data-match-time="2026-08-22T18:00:00" style="font-family:'Orbitron';color:var(--orange);">--</div></div>
+    </div>
+  </main>
+
+  <script src="../js/app.js"></script>
+  <script src="../js/dashboard.js"></script>
+  <script src="../js/tournament.js"></script>
+</body>
+</html>

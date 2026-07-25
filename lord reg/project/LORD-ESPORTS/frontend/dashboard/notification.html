@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notifications — LORD ESPORTZ</title>
+  <meta name="description" content="Tournament reminders, payment status, room IDs, and match results.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/dashboard.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <style>
+    .notif-item { padding:1.25rem; display:flex; gap:1rem; margin-bottom:0.75rem; cursor:none; position:relative; }
+    .notif-item.unread { border-color:rgba(255,0,0,0.5); }
+    .notif-item.unread::before { content:''; position:absolute; top:50%; right:1.25rem; transform:translateY(-50%); width:8px; height:8px; border-radius:50%; background:var(--red); box-shadow:0 0 8px var(--red); }
+    .notif-icon { width:44px; height:44px; border-radius:12px; display:flex; align-items:center; justify-content:center; flex-shrink:0; font-size:1.1rem; }
+    .notif-icon.red { background:rgba(255,0,0,0.15); border:1px solid rgba(255,0,0,0.3); color:var(--red); }
+    .notif-icon.orange { background:rgba(255,85,0,0.15); border:1px solid rgba(255,85,0,0.3); color:var(--orange); }
+    .notif-icon.green { background:rgba(0,255,100,0.15); border:1px solid rgba(0,255,100,0.3); color:#00ff64; }
+    .notif-item h4 { font-family:'Orbitron'; font-size:0.9rem; color:#fff; }
+    .notif-item p { font-size:0.85rem; color:rgba(255,255,255,0.5); margin-top:0.25rem; }
+    .notif-item .notif-time { font-size:0.75rem; color:rgba(255,255,255,0.3); margin-top:0.5rem; }
+    .notif-filter { padding:0.5rem 1.3rem; border-radius:999px; background:var(--glass-bg); border:1px solid var(--glass-border); color:rgba(255,255,255,0.7); font-family:'Orbitron'; font-size:0.75rem; text-transform:uppercase; cursor:none; transition:all var(--transition); }
+    .notif-filter.active, .notif-filter:hover { background:linear-gradient(135deg,var(--red),var(--orange)); border-color:transparent; color:#fff; }
+  </style>
+</head>
+<body>
+
+  <div id="dashSidebarSlot"></div>
+
+  <main class="dash-main">
+    <div class="dash-header"><h1>NOTIFICATIONS</h1><div class="dash-actions"><button class="btn-ghost btn-sm"><i class="fa-solid fa-check-double"></i> Mark All Read</button></div></div>
+
+    <!-- Filter -->
+    <div class="filter-bar reveal">
+      <button class="notif-filter active" data-notif-type="all">All</button>
+      <button class="notif-filter" data-notif-type="reminder">Tournament</button>
+      <button class="notif-filter" data-notif-type="payment">Payment</button>
+      <button class="notif-filter" data-notif-type="room">Room ID</button>
+      <button class="notif-filter" data-notif-type="result">Results</button>
+    </div>
+
+    <!-- Notifications -->
+    <div class="reveal">
+      <div class="glass-card notif-item unread" data-notif-cat="room">
+        <div class="notif-icon red"><i class="fa-solid fa-key"></i></div>
+        <div><h4>Room ID — Free Fire Pro Series Match 3</h4><p>Room ID: 8847203 · Password: LORDFF7</p><div class="notif-time">10 minutes ago</div></div>
+      </div>
+      <div class="glass-card notif-item unread" data-notif-cat="reminder">
+        <div class="notif-icon orange"><i class="fa-solid fa-trophy"></i></div>
+        <div><h4>Tournament Starting Soon</h4><p>LORD Pro Series Match 3 starts in 1 hour. Be ready!</p><div class="notif-time">1 hour ago</div></div>
+      </div>
+      <div class="glass-card notif-item unread" data-notif-cat="payment">
+        <div class="notif-icon green"><i class="fa-solid fa-wallet"></i></div>
+        <div><h4>Prize Money Credited</h4><p>₹2,50,000 credited to your wallet for BGMI Masters Cup win.</p><div class="notif-time">3 hours ago</div></div>
+      </div>
+      <div class="glass-card notif-item" data-notif-cat="result">
+        <div class="notif-icon green"><i class="fa-solid fa-crown"></i></div>
+        <div><h4>Match Result — You Won!</h4><p>Congratulations! You placed 1st in BGMI Masters Cup with 248 kills.</p><div class="notif-time">5 hours ago</div></div>
+      </div>
+      <div class="glass-card notif-item" data-notif-cat="payment">
+        <div class="notif-icon orange"><i class="fa-solid fa-credit-card"></i></div>
+        <div><h4>Registration Confirmed</h4><p>Your entry for Valorant Champions Clash is confirmed. Entry fee ₹1000 paid.</p><div class="notif-time">1 day ago</div></div>
+      </div>
+      <div class="glass-card notif-item" data-notif-cat="reminder">
+        <div class="notif-icon orange"><i class="fa-solid fa-bell"></i></div>
+        <div><h4>New Tournament Available</h4><p>Free Fire Solo Showdown registration is now open. 250 slots only.</p><div class="notif-time">2 days ago</div></div>
+      </div>
+    </div>
+  </main>
+
+  <script src="../js/app.js"></script>
+  <script src="../js/notification.js"></script>
+</body>
+</html>

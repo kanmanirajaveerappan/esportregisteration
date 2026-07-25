@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Payment — LORD ESPORTZ</title>
+  <meta name="description" content="Pay tournament entry fees via UPI, upload payment screenshot, and view payment history.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/dashboard.css">
+  <link rel="stylesheet" href="../css/tournament.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+
+  <div id="dashSidebarSlot"></div>
+
+  <main class="dash-main">
+    <div class="dash-header"><h1>PAYMENT</h1></div>
+
+    <!-- Registration Steps -->
+    <div class="reg-steps reveal">
+      <div class="reg-step active"><div class="rs-num">1</div><div class="rs-label">Select</div></div>
+      <div class="reg-step"><div class="rs-num">2</div><div class="rs-label">Pay</div></div>
+      <div class="reg-step"><div class="rs-num">3</div><div class="rs-label">Upload</div></div>
+      <div class="reg-step"><div class="rs-num">4</div><div class="rs-label">Confirm</div></div>
+    </div>
+
+    <!-- Step 1: Tournament Selection -->
+    <div class="pay-step">
+      <div class="glass-card form-card wide" style="margin:0;">
+        <h3 style="margin-bottom:1.5rem;">SELECT TOURNAMENT</h3>
+        <div class="form-group">
+          <label>Tournament</label>
+          <select class="form-input">
+            <option>LORD Pro Series — Free Fire (₹500)</option>
+            <option>BGMI Masters Cup (₹300)</option>
+            <option>Valorant Champions Clash (₹1000)</option>
+            <option>Free Fire Solo Showdown (₹100)</option>
+          </select>
+        </div>
+        <div class="form-group"><label>Entry Fee</label><input type="text" class="form-input" value="₹500" readonly></div>
+        <button data-pay-next class="btn-lord btn-block"><span>Proceed to Payment <i class="fa-solid fa-arrow-right"></i></span></button>
+      </div>
+    </div>
+
+    <!-- Step 2: UPI Payment -->
+    <div class="pay-step hidden">
+      <div class="glass-card form-card wide" style="margin:0;">
+        <h3 style="margin-bottom:1.5rem;">PAY VIA UPI</h3>
+        <div class="qr-box">
+          <div class="qr-code" id="qrCode"></div>
+          <p style="color:rgba(255,255,255,0.6);margin-bottom:0.5rem;">Scan the QR or pay to the UPI ID below</p>
+          <p class="upi-id" id="upiId">lordesportz@upi</p>
+          <button id="copyUpi" class="btn-ghost btn-sm"><i class="fa-solid fa-copy"></i> Copy UPI ID</button>
+        </div>
+        <div class="form-group"><label>Transaction ID (UTR)</label><input type="text" class="form-input" placeholder="Enter 12-digit transaction ID" required></div>
+        <div class="flex gap-1">
+          <button data-pay-prev class="btn-ghost btn-block"><i class="fa-solid fa-arrow-left"></i> Back</button>
+          <button data-pay-next class="btn-lord btn-block"><span>Continue <i class="fa-solid fa-arrow-right"></i></span></button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Step 3: Upload Screenshot -->
+    <div class="pay-step hidden">
+      <div class="glass-card form-card wide" style="margin:0;">
+        <h3 style="margin-bottom:1.5rem;">UPLOAD PAYMENT SCREENSHOT</h3>
+        <div class="upload-box" id="uploadBox">
+          <i class="fa-solid fa-cloud-arrow-up"></i>
+          <p>Click to upload payment screenshot (PNG/JPG)</p>
+        </div>
+        <input type="file" id="uploadInput" accept="image/*" style="display:none;">
+        <div id="uploadPreview" class="hidden"></div>
+        <div class="flex gap-1 mt-2">
+          <button data-pay-prev class="btn-ghost btn-block"><i class="fa-solid fa-arrow-left"></i> Back</button>
+          <button data-pay-next class="btn-lord btn-block"><span>Submit <i class="fa-solid fa-arrow-right"></i></span></button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Step 4: Confirmation -->
+    <div class="pay-step hidden">
+      <div class="glass-card form-card wide" style="margin:0;text-align:center;">
+        <div style="width:80px;height:80px;border-radius:50%;background:rgba(0,255,100,0.15);border:2px solid rgba(0,255,100,0.3);display:flex;align-items:center;justify-content:center;margin:0 auto 1.5rem;font-size:2.5rem;color:#00ff64;"><i class="fa-solid fa-check"></i></div>
+        <h3 style="margin-bottom:1rem;">PAYMENT CONFIRMED!</h3>
+        <p class="text-white-60" style="margin-bottom:1.5rem;">Your registration for LORD Pro Series — Free Fire is confirmed. Room ID will be shared 15 minutes before the match in your notifications.</p>
+        <div style="background:rgba(10,10,10,0.5);border-radius:10px;padding:1.5rem;margin-bottom:1.5rem;text-align:left;">
+          <div class="info-row" style="display:flex;justify-content:space-between;padding:0.5rem 0;"><span style="color:rgba(255,255,255,0.5);">Tournament</span><span style="color:var(--orange);font-family:'Orbitron';">LORD Pro Series</span></div>
+          <div class="info-row" style="display:flex;justify-content:space-between;padding:0.5rem 0;"><span style="color:rgba(255,255,255,0.5);">Amount Paid</span><span style="color:var(--orange);font-family:'Orbitron';">₹500</span></div>
+          <div class="info-row" style="display:flex;justify-content:space-between;padding:0.5rem 0;"><span style="color:rgba(255,255,255,0.5);">Transaction ID</span><span style="color:var(--orange);font-family:'Orbitron';">LX20260725001</span></div>
+          <div class="info-row" style="display:flex;justify-content:space-between;padding:0.5rem 0;"><span style="color:rgba(255,255,255,0.5);">Status</span><span class="badge badge-green">Confirmed</span></div>
+        </div>
+        <a href="dashboard.html" class="btn-lord btn-block"><span>Go to Dashboard <i class="fa-solid fa-arrow-right"></i></span></a>
+      </div>
+    </div>
+
+    <!-- Payment History -->
+    <div class="glass-card dash-card reveal mt-3" style="margin-top:2rem;">
+      <h3>PAYMENT HISTORY</h3>
+      <div class="table-wrap">
+        <table class="lord-table">
+          <thead><tr><th>Date</th><th>Tournament</th><th>Amount</th><th>Transaction ID</th><th>Status</th></tr></thead>
+          <tbody>
+            <tr><td>Jul 25, 2026</td><td>LORD Pro Series</td><td>₹500</td><td>LX20260725001</td><td><span class="badge badge-green">Confirmed</span></td></tr>
+            <tr><td>Jul 10, 2026</td><td>BGMI Masters Cup</td><td>₹300</td><td>LX20260710002</td><td><span class="badge badge-green">Confirmed</span></td></tr>
+            <tr><td>Jun 28, 2026</td><td>Valorant Champions Clash</td><td>₹1000</td><td>LX20260628003</td><td><span class="badge badge-green">Confirmed</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+
+  <script src="../js/app.js"></script>
+  <script src="../js/payment.js"></script>
+</body>
+</html>
